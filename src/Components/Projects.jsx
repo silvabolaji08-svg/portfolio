@@ -21,6 +21,7 @@ const projects = [
     github: 'https://github.com/silvabolaji08-svg/voltix-.git',
     demo: 'https://voltix-pink.vercel.app/',
   },
+  
   // Add new projects here — they'll show on /projects automatically.
   // Only the first `limit` (see below) show on the Home page.
 ];
