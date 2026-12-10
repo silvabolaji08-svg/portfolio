@@ -21,6 +21,16 @@ const projects = [
     github: 'https://github.com/silvabolaji08-svg/voltix-.git',
     demo: 'https://voltix-pink.vercel.app/',
   },
+   {
+    name: 'MoneyFlow',
+    year: '2026',
+    desc: 'A personal finance management platform for tracking income and expenses, managing accounts and budgets, and monitoring savings goals.',
+    stack: ['Next.js', 'React', 'TypeScript', 'PostgreSQL', 'Prisma', 'NextAuth', 'Neon'],
+    image: '/projects/moneyflow.png',
+    color: '#10b981',
+    github: 'https://github.com/silvabolaji08-svg/Money-flow',
+    demo: 'https://money-flow-kappa-peach.vercel.app',
+  },
   
   // Add new projects here — they'll show on /projects automatically.
   // Only the first `limit` (see below) show on the Home page.
