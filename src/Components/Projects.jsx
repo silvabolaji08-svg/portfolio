@@ -26,7 +26,7 @@ const projects = [
     year: '2026',
     desc: 'A personal finance management platform for tracking income and expenses, managing accounts and budgets, and monitoring savings goals.',
     stack: ['Next.js', 'React', 'TypeScript', 'PostgreSQL', 'Prisma', 'NextAuth', 'Neon'],
-    image: '/projects/moneyflow.png',
+    image: '/projects/Moneyflow.png',
     color: '#10b981',
     github: 'https://github.com/silvabolaji08-svg/Money-flow',
     demo: 'https://money-flow-kappa-peach.vercel.app',
